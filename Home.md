@@ -5,7 +5,9 @@
 
 breadcumb of above created by this code in one of my project
 
-`AndBreadCumb breadCumb=new AndBreadCumb(context);
+`
+
+        AndBreadCumb breadCumb=new AndBreadCumb(context);
         breadCumb.setLayout(...);
         breadCumb.setRTL(true);
         breadCumb.AddNewItem(new AndBreadCumbItem(0, "Home"));
@@ -20,4 +22,6 @@ breadcumb of above created by this code in one of my project
                 //do anything you want on each text
             }
         });
-        breadCumb.UpdatePath();`
+        breadCumb.UpdatePath();
+
+`
