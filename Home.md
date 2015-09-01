@@ -5,39 +5,19 @@
 
 breadcumb of above created by this code in one of my project
 
-`protected AndBreadCumb breadCumb;
-   protected static List<AndBreadCumbItem> items;
-protected void PrepareBreadCumb()
-    {
-        if(breadCumb!=null)return;
-
-        breadCumb=new AndBreadCumb(getActivity());
-        AndBreadCumbItem homeItem=new AndBreadCumbItem(0,"صفحه اصلی");
-        LinearLayout layout=(LinearLayout)getActivity().findViewById(R.id.breadcumblayout);
-        layout.setPadding(8, 8, 8, 8);
-        breadCumb.setLayout(layout);
-        breadCumb.AddNewItem(homeItem);
-        breadCumb.setTextSize(26);
+`AndBreadCumb breadCumb=new AndBreadCumb(context);
+        breadCumb.setLayout(...);
+        breadCumb.setRTL(true);
+        breadCumb.AddNewItem(new AndBreadCumbItem(0, "Home"));
+        breadCumb.AddNewItem(new AndBreadCumbItem(12, "Category1"));
         breadCumb.SetTinyNextNodeImage(R.drawable.arrow);
         breadCumb.SetViewStyleId(R.drawable.list_item_style);
-        boolean rtl=true;
-        breadCumb.setRTL(rtl);
+        breadCumb.setTextSize(25);
+
         breadCumb.setOnTextViewUpdate(new ITextViewUpdate() {
             @Override
             public TextView UpdateTextView(Context context, TextView tv) {
-                tv.setTextColor(context
-                        .getResources().getColor(R.color.BreadCumbTextColor));
-                //custom font
-                tv.setTypeface(new FontSystem().get_General_Font(context));
-                return tv;
+                //do anything you want on each text
             }
         });
-        if(items!=null && items.size()>0)
-        {
-            for (AndBreadCumbItem item:items)
-            {
-                breadCumb.AddNewItem(item);
-            }
-        }
-
-    }`
+        breadCumb.UpdatePath();`
