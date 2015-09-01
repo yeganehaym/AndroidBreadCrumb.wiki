@@ -5,9 +5,7 @@
 
 breadcumb of above created by this code in one of my project
 
-`
-
-   protected AndBreadCumb breadCumb;
+`protected AndBreadCumb breadCumb;
    protected static List<AndBreadCumbItem> items;
 protected void PrepareBreadCumb()
     {
@@ -42,5 +40,4 @@ protected void PrepareBreadCumb()
             }
         }
 
-    }
-`
+    }`
